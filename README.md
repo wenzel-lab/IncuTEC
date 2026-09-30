@@ -5,7 +5,7 @@ IncuTEC is a custom microscope incubator that uses a thermoelectric
 the [SQUID microscope](https://github.com/wenzel-lab/SQUID-bioimaging-platform)
 and other optical instruments with a similar footprint.
 
-![IncuTEC enclosure around a SQUID microscope](images/example-squid-enclosure.jpg)
+![IncuTEC enclosure around a SQUID microscope](images/SiMoRa-raman-microscope-V2.jpg)
 
 ## Documentation
 
