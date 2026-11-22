@@ -19,6 +19,10 @@ and other optical instruments with a similar footprint.
 | [UIM V2 user manual (English)](docs/uim-v2-user-manual-en.pdf) | Operation and configuration of the temperature controller display |
 | [Temperature control module FAQ (English)](docs/tcm-temperature-control-module-faq-en.pdf) | Initial configuration and troubleshooting for the TCM controller |
 | [UIM display module notes](docs/uim-display-module-notes.md) | Project-specific notes about language and maximum output voltage |
+| [CO₂ sensor upgrade (ExplorIR-M)](docs/co2-sensor-explorir-m-integration.md) | Wiring, firmware and commissioning of the 0–20 % CO₂ sensor |
+| [Temperature control and fan noise](docs/temperature-control-and-fan-noise.md) | Why heating is slow on 12 V, the 24 V supply, controller settings and fan options |
+| [TCM-M115 quick reference (English)](docs/tcm-m115-quick-reference-en.md) | Connectors, UIM menu paths, protections and settings, digested from the Chinese manual |
+| [Manufacturer reference documents](docs/external-references.md) | Index of the data sheets and manuals in `docs/`, their sources, and what is still missing |
 
 ### Temperature-control references
 
@@ -26,11 +30,27 @@ and other optical instruments with a similar footprint.
 - [UIM universal display module overview (English)](docs/uim-universal-display-module-overview-en.pdf)
 - [TCM parallel operation application note (English)](docs/tcm-parallel-operation-application-note-en.pdf)
 - [Alternate translation of the TCM parallel operation application note](docs/tcm-parallel-operation-application-note-en-alternate.pdf)
+- [TCM user manual (Chinese)](docs/tcm-user-manual-zh.pdf)
+- [Standard TCM data sheet (Chinese)](docs/tcm-standard-datasheet-zh.pdf)
+- [TCM-M115 engineering change notice, February 2022 (Chinese)](docs/tcm-m115-engineering-change-notice-2022-02-zh.pdf)
+- [TCM power supply selection note (Chinese)](docs/tcm-power-supply-selection-zh.pdf)
+- [TCM RS-232 protocol (Chinese)](docs/tcm-rs232-protocol-zh.pdf) and the
+  manufacturer's [example parser in C](docs/tcm-rs232-protocol-parser-example.c)
 - [Laird: heating and cooling of incubator chambers (2020)](docs/laird-incubator-heating-cooling-application-note-2020.pdf)
 - [Laird SAA-170-24-22 thermoelectric cooler datasheet](docs/laird-saa-170-24-22-tec-datasheet.pdf)
+- [Laird SAA-170-24-22 datasheet, 2019 edition](docs/laird-saa-170-24-22-tec-datasheet-2019.pdf)
+  (adds fan currents, fuse and ripple requirements)
+
+### Power supply datasheets
+
+- [HDPLEX 250 W GaN ATX supply (product page)](docs/hdplex-250w-gan-atx-psu-product-page.pdf),
+  the supply in the controller box
+- [Mean Well LRS-200 series](docs/meanwell-lrs-200-power-supply-datasheet.pdf),
+  the 24 V supply for the temperature controller
 
 ### Sensor datasheets
 
+- [GSS ExplorIR-M CO₂ sensor, 0–20 %](docs/SensorDatasheets/gss-explorir-m-co2-sensor-datasheet.pdf)
 - [Sensirion SCD30 CO₂, humidity, and temperature sensor](docs/SensorDatasheets/sensirion-scd30-co2-sensor-datasheet.pdf)
 - [Winsen ME2-O2 oxygen sensor](docs/SensorDatasheets/winsen-me2-o2-sensor-manual.pdf)
 - [Seeed Grove SHT35 temperature and humidity sensor](docs/SensorDatasheets/seeed-grove-sht35-temperature-humidity-sensor-datasheet.pdf)
@@ -90,8 +110,9 @@ Prakash Lab and adapted for additional uses and gas control.
 
 ## Bill of materials highlights
 
-- [Yexian TCM Standard temperature controller](http://yexian.com/product/tcm_standard.htm)
-  with PID auto-tuning
+- [Yexian TCM-M115 temperature controller](https://oeshine.com/html/product/wenkongmokuai/biaozhunbanwenkongmokuai/24.html)
+  with PID auto-tuning (the manufacturer's site moved from yexian.com to
+  oeshine.com)
 - [Laird SAA-170-24-22 air-to-air thermoelectric cooler](https://www.mouser.cl/ProductDetail/Laird-Thermal-Systems/387000612?qs=uwxL4vQweFP51dqtRIyGCw%3D%3D)
 - Acrylic sheet or rigid insulating foam for the enclosure
 
