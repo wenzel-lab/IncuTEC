@@ -109,7 +109,9 @@ outside, standing free.
 Its mains and output screw terminals are open to the touch. It needs a
 terminal cover before it is used on the bench; printable end caps that hold
 an IEC C14 inlet with switch and fuse are common for this supply series
-because 3D printers use it. Connect the protective earth.
+because 3D printers use it. Connect the protective earth. The cover
+used here is linked in the
+[bill of materials](../README.md#bill-of-materials-highlights).
 
 ### Change-over, step by step
 

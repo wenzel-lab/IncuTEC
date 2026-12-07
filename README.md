@@ -7,6 +7,11 @@ and other optical instruments with a similar footprint.
 
 ![IncuTEC enclosure around a SQUID microscope](images/SiMoRa-raman-microscope-V2.jpg)
 
+Find out more about this incubator and other open-source hardware for
+bioimaging on the [LIBRE hub website](https://librehub.github.io/), the
+[LIBRE hub YouTube channel](https://www.youtube.com/@librehub) and our
+[Printables page](https://www.printables.com/@WenzelLab).
+
 ## Documentation
 
 ### Start here
@@ -115,6 +120,15 @@ Prakash Lab and adapted for additional uses and gas control.
   oeshine.com)
 - [Laird SAA-170-24-22 air-to-air thermoelectric cooler](https://www.mouser.cl/ProductDetail/Laird-Thermal-Systems/387000612?qs=uwxL4vQweFP51dqtRIyGCw%3D%3D)
 - Acrylic sheet or rigid insulating foam for the enclosure
+- [Mean Well LRS-200-24](docs/meanwell-lrs-200-power-supply-datasheet.pdf),
+  the 24 V supply for the temperature controller, with a printed
+  [terminal cover](https://www.printables.com/model/576699-cover-protection-power-supply-meanwell-rsplrs200-2)
+  (third-party design)
+- IEC 320 C14 mains inlet module with switch and fuse holder
+  ([example](https://www.amazon.com/gp/product/B082ZFRV1B)) in a printed
+  [housing](3DModels/MainsInletHousing.stl)
+  ([CAD](https://cad.onshape.com/documents/8210eedd2f7129b1a93789d4/w/450ebb8e49cd4326378a0e79/e/09c4d2a9f92105e360423850)),
+  glued to the back wall of the acrylic enclosure
 
 ## Open items
 
@@ -122,3 +136,14 @@ Prakash Lab and adapted for additional uses and gas control.
   configurations.
 - Validate the achievable CO₂ control range around the 5% setpoint.
 - Install an independent room CO₂ monitor.
+
+## License
+
+Hardware design and documentation: [CERN OHL 2W](LICENSE).
+
+Software: [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
+The gas-controller firmware builds on MIT-licensed code by Achim Herrmann;
+his notice stays in the source files.
+
+This project is Open Source Hardware - please acknowledge us when using the
+hardware or sharing modifications.
